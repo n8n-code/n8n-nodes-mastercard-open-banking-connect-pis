@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-mastercard-open-banking-connect-pis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Banking - Payments initiation service",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-mastercard-open-banking-connect-pis",
